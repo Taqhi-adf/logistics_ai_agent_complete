@@ -1,0 +1,4 @@
+# Optional semantic/vector retrieval upgrade (can be large on an 8 GB laptop).
+sentence-transformers>=3.0,<4.0
+faiss-cpu>=1.8,<2.0
+numpy>=1.26,<3.0
