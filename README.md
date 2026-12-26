@@ -1,4 +1,5 @@
 # Smart Logistics & Pharma Cold-Chain AI Agent
+<img width="1344" height="756" alt="Gemini_Generated_Image_e43a04121ab51898" src="https://github.com/user-attachments/assets/cbacb600-4af1-4461-9fc5-cb75f4e83dd5" />
 
 A fresher-friendly, production-minded portfolio project that receives shipment temperature events, retrieves relevant cold-chain guidance, makes a transparent rule-based safety decision, stores the event idempotently, queues an alert, and exposes an API, Streamlit dashboard, health checks, metrics, tests, and Docker deployment.
 
@@ -130,6 +131,7 @@ streamlit run app/dashboard.py
 ```
 
 Streamlit opens in your browser (normally http://localhost:8501). Use the sidebar to submit a demo event, inspect shipment history, and review pending alerts.
+<img width="1344" height="756" alt="Gemini_Generated_Image_e43a04121ab51898 (1)" src="https://github.com/user-attachments/assets/35f9ac81-d669-4025-8dcc-1b1ca75dfd1f" />
 
 ## 6. Run tests
 
@@ -229,6 +231,9 @@ The response contains the event ID, decision, matched knowledge snippets, and wh
 - `app/main.py`: API routes, idempotency, transaction, health, and metrics.
 - `app/dashboard.py`: Streamlit UI that calls the API and shows operational data.
 - `tests/test_api.py`: checks healthy events, breaches, and idempotency.
+
+<img width="1344" height="756" alt="Gemini_Generated_Image_e43a04121ab51898 (2)" src="https://github.com/user-attachments/assets/71e63258-c795-4d7c-a72d-dc354e7d07a1" />
+
 
 ## Next steps to make it genuinely enterprise-ready
 
